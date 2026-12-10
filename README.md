@@ -22,7 +22,7 @@
     <td width="33%" valign="top">
       <h4><a href="https://github.com/Louguerrier22/MayorSystem">MayorSystem</a></h4>
       <p>Elections &amp; perks engine for Paper 1.21.4+ servers.</p>
-      <sub>Kotlin · Astro · <a href="https://modrinth.com/plugin/mayorsystem">Modrinth</a></sub>
+      <sub>Kotlin · Paper · <a href="https://modrinth.com/plugin/mayorsystem">Modrinth</a></sub>
     </td>
     <td width="33%" valign="top">
       <h4><a href="https://github.com/Louguerrier22/llm-usb">llm-usb</a></h4>
