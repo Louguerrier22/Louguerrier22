@@ -20,9 +20,9 @@
       <sub>Rust · Tauri · TypeScript</sub>
     </td>
     <td width="33%" valign="top">
-      <h4><a href="https://github.com/Louguerrier22/ContractScrolls">ContractScrolls</a></h4>
-      <p>Signed in-game agreements &amp; evidence logs that lighten staff workload.</p>
-      <sub>Kotlin · Paper</sub>
+      <h4><a href="https://github.com/Louguerrier22/MinecraftPCviber">MinecraftPCviber</a></h4>
+      <p>Syncs your PC's OpenRGB lighting to live Minecraft gameplay.</p>
+      <sub>Kotlin · OpenRGB</sub>
     </td>
     <td width="33%" valign="top">
       <h4><a href="https://github.com/Louguerrier22/llm-usb">llm-usb</a></h4>
@@ -104,7 +104,7 @@
 ### Other Work
 
 - **L1 Development** — Client web platforms, PHP/Laravel backends, Shopify themes, and custom integrations.
-- **Minecraft Plugins & Mods** — [SuperClearChat](https://github.com/Louguerrier22/SuperClearChat), [EscapeElytraMacer](https://github.com/Louguerrier22/EscapeElytraMacer), [MinecraftPCviber](https://github.com/Louguerrier22/MinecraftPCviber), and [DecentralizedChat](https://github.com/Louguerrier22/DecentralizedChat).
+- **Minecraft Plugins & Mods** — [ContractScrolls](https://github.com/Louguerrier22/ContractScrolls), [SuperClearChat](https://github.com/Louguerrier22/SuperClearChat), [EscapeElytraMacer](https://github.com/Louguerrier22/EscapeElytraMacer), and [DecentralizedChat](https://github.com/Louguerrier22/DecentralizedChat).
 - **StarForgedSMP** *(Legacy)* — Past Java/Bedrock crossplay network (Kotlin, Paper, Velocity, PostgreSQL).
 
 <p align="center">
