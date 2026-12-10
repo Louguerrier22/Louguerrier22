@@ -32,6 +32,54 @@
   </tr>
 </table>
 
+### MayorSystem Ecosystem
+
+<table>
+  <tr>
+    <td width="54%" valign="top">
+      <h4><a href="https://github.com/Louguerrier22/MayorSystem">MayorSystem</a></h4>
+      <p>Server elections, mayor terms, and modular server-wide perks for Paper 1.21.4+.</p>
+      <sub>Kotlin · Paper · <a href="https://louguerrier22.github.io/MayorSystem/">Docs</a> · <a href="https://modrinth.com/plugin/mayorsystem">Modrinth</a></sub>
+      <br /><br />
+      <strong>Official Addons</strong>
+      <ul>
+        <li>
+          <a href="https://github.com/Louguerrier22/SystemSellAddon"><strong>SystemSellAddon</strong></a> — Category <code>/sell</code> progression, enchantment worth &amp; ledger, tier-up celebrations, and live MayorSystem sell bonuses.
+        </li>
+        <li>
+          <a href="https://github.com/Louguerrier22/SystemSkyblockStyleAddon"><strong>SystemSkyblockStyleAddon</strong></a> — Skyblock-style perk pack extending MayorSystem elections.
+        </li>
+      </ul>
+    </td>
+    <td width="46%" valign="middle" align="center">
+      <a href="https://github.com/Louguerrier22/SystemSellAddon">
+        <img src="https://raw.githubusercontent.com/Louguerrier22/SystemSellAddon/main/docs/images/tier-up.gif" width="100%" alt="SystemSellAddon Tier-Up Celebration" />
+      </a>
+      <br />
+      <sub>SystemSellAddon v1.1.0 — Tier-Up Celebration</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary>Preview GUIs (Market Ledger &amp; Enchantment Ledger)</summary>
+  <br />
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://raw.githubusercontent.com/Louguerrier22/SystemSellAddon/main/docs/images/worth-gui.png" width="100%" alt="Market Ledger GUI" />
+        <br />
+        <sub>Market Ledger (<code>/worth</code>)</sub>
+      </td>
+      <td width="50%" align="center">
+        <img src="https://raw.githubusercontent.com/Louguerrier22/SystemSellAddon/main/docs/images/enchant-worth-gui.png" width="100%" alt="Enchantment Ledger GUI" />
+        <br />
+        <sub>Enchantment Ledger</sub>
+      </td>
+    </tr>
+  </table>
+</details>
+
 ### Stack
 
 <p align="center">
@@ -44,10 +92,9 @@
 ### Other Work
 
 - **L1 Development** — Client web platforms, PHP/Laravel backends, Shopify themes, and custom integrations.
-- **Minecraft Ecosystem** — [ContractScrolls](https://github.com/Louguerrier22/ContractScrolls), [SystemSellAddon](https://github.com/Louguerrier22/SystemSellAddon), [SystemSkyblockStyleAddon](https://github.com/Louguerrier22/SystemSkyblockStyleAddon), [SuperClearChat](https://github.com/Louguerrier22/SuperClearChat), [MinecraftPCviber](https://github.com/Louguerrier22/MinecraftPCviber), and [DecentralizedChat](https://github.com/Louguerrier22/DecentralizedChat).
+- **Minecraft Plugins & Mods** — [ContractScrolls](https://github.com/Louguerrier22/ContractScrolls), [SuperClearChat](https://github.com/Louguerrier22/SuperClearChat), [EscapeElytraMacer](https://github.com/Louguerrier22/EscapeElytraMacer), [MinecraftPCviber](https://github.com/Louguerrier22/MinecraftPCviber), and [DecentralizedChat](https://github.com/Louguerrier22/DecentralizedChat).
 - **StarForgedSMP** *(Legacy)* — Past Java/Bedrock crossplay network (Kotlin, Paper, Velocity, PostgreSQL).
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Louguerrier22&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
 </p>
-
