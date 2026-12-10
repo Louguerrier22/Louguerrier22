@@ -14,23 +14,23 @@
 
 ## About Me
 
-- Building software with **Rust, Tauri, Java, Kotlin, Python, JavaScript, C#, and PHP**.
-- Working across **desktop apps, local AI / LLMs, web applications, databases, networking, and cybersecurity**.
+- Primarily building with **Kotlin, TypeScript, Rust, and Tauri**, alongside **Java, Astro, PowerShell, Python, and PHP/Laravel**.
+- Working across **desktop apps, Minecraft server systems, local AI / LLMs, web platforms, networking, and cybersecurity**.
 - Shipping websites, client platforms, integrations, and custom software through **L1 Development**.
 - Focused on clear interfaces, reliable behavior, and maintainable code.
 
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,tauri,java,kotlin,python,js,php,laravel&theme=dark" alt="Rust, Tauri, Java, Kotlin, Python, JavaScript, PHP, Laravel" />
+  <img src="https://skillicons.dev/icons?i=kotlin,ts,rust,tauri,astro,js,java,gradle&theme=dark" alt="Kotlin, TypeScript, Rust, Tauri, Astro, JavaScript, Java, Gradle" />
 </p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,mysql,gradle,git,github,bash&theme=dark" alt="C#, .NET, PostgreSQL, MySQL, Gradle, Git, GitHub, Bash" />
+  <img src="https://skillicons.dev/icons?i=powershell,python,php,laravel,postgres,mysql,git,bash&theme=dark" alt="PowerShell, Python, PHP, Laravel, PostgreSQL, MySQL, Git, Bash" />
 </p>
 
 <p align="center">
   <strong>Local AI:</strong> GGUF &middot; llama.cpp &middot; LM Studio &middot; Ollama &middot; Hugging Face<br />
-  <strong>Desktop &amp; Systems:</strong> Tauri &middot; WinUI &middot; .NET &middot; Paper &middot; Velocity
+  <strong>Minecraft:</strong> Paper &middot; Velocity &middot; Fabric &middot; Geyser/Floodgate
 </p>
 
 ---
@@ -38,7 +38,7 @@
 ## Featured Projects
 
 ### [Reponiq](https://github.com/Louguerrier22/Reponiq)
-A fast, lightweight, cross-platform Git & GitHub desktop client built with **Rust** and **Tauri** to manage repositories, track activity, and streamline daily workflows.
+A fast, lightweight, cross-platform Git & GitHub desktop client built with **TypeScript, Rust, and Tauri** to manage repositories, track activity, and streamline daily workflows.
 
 ### [MayorSystem](https://github.com/Louguerrier22/MayorSystem)
 A customizable Paper 1.21.4+ plugin for mayor elections, voting, server-wide perks, displays, admin tools, and addon development.
@@ -53,10 +53,10 @@ A curated, portable library of top open-weight and uncensored GGUF LLMs (from 8 
 
 | Project | Description |
 | --- | --- |
-| [**StellarProtect**](https://github.com/Louguerrier22/StellarProtect) | Core block/data logging plugin built as an alternative to CoreProtect. |
 | [**ContractScrolls**](https://github.com/Louguerrier22/ContractScrolls) | Evidence tools to lighten moderation workload for Minecraft server staff. |
 | [**SystemSellAddon**](https://github.com/Louguerrier22/SystemSellAddon) | Sell/worth plugin with MayorSystem perk bonus integration. |
 | [**SystemSkyblockStyleAddon**](https://github.com/Louguerrier22/SystemSkyblockStyleAddon) | Skyblock-style perks addon for MayorSystem. |
+| [**SuperClearChat**](https://github.com/Louguerrier22/SuperClearChat) | Lightweight clear-chat plugin for Minecraft 1.21+. |
 | [**MinecraftPCviber**](https://github.com/Louguerrier22/MinecraftPCviber) | Gameplay-driven RGB lighting through OpenRGB. |
 | [**DecentralizedChat**](https://github.com/Louguerrier22/DecentralizedChat) | Decentralized chat experiment written in Kotlin. |
 | **StarForgedSMP** *(Legacy)* | Past crossplay Minecraft network (Kotlin, Paper, Velocity, PostgreSQL, Geyser/Floodgate). |
