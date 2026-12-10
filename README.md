@@ -20,9 +20,9 @@
       <sub>Rust · Tauri · TypeScript</sub>
     </td>
     <td width="33%" valign="top">
-      <h4><a href="https://github.com/Louguerrier22/MayorSystem">MayorSystem</a></h4>
-      <p>Elections &amp; perks engine for Paper 1.21.4+ servers.</p>
-      <sub>Kotlin · Paper · <a href="https://modrinth.com/plugin/mayorsystem">Modrinth</a></sub>
+      <h4><a href="https://github.com/Louguerrier22/ContractScrolls">ContractScrolls</a></h4>
+      <p>Signed in-game agreements &amp; evidence logs that lighten staff workload.</p>
+      <sub>Kotlin · Paper</sub>
     </td>
     <td width="33%" valign="top">
       <h4><a href="https://github.com/Louguerrier22/llm-usb">llm-usb</a></h4>
@@ -62,19 +62,31 @@
 </table>
 
 <details>
-  <summary>Preview GUIs (Market Ledger &amp; Enchantment Ledger)</summary>
+  <summary>Preview MayorSystem (Menus, Perks &amp; NPC)</summary>
   <br />
   <table>
     <tr>
       <td width="50%" align="center">
-        <img src="https://raw.githubusercontent.com/Louguerrier22/SystemSellAddon/main/docs/images/worth-gui.png" width="100%" alt="Market Ledger GUI" />
+        <img src="https://raw.githubusercontent.com/Louguerrier22/MayorSystem/main/docs/images/main-menu.png" width="100%" alt="MayorSystem Main Menu" />
         <br />
-        <sub>Market Ledger (<code>/worth</code>)</sub>
+        <sub>Main Menu (<code>/mayor</code>)</sub>
       </td>
       <td width="50%" align="center">
-        <img src="https://raw.githubusercontent.com/Louguerrier22/SystemSellAddon/main/docs/images/enchant-worth-gui.png" width="100%" alt="Enchantment Ledger GUI" />
+        <img src="https://raw.githubusercontent.com/Louguerrier22/MayorSystem/main/docs/images/vote-menu.png" width="100%" alt="MayorSystem Voting Menu" />
         <br />
-        <sub>Enchantment Ledger</sub>
+        <sub>Election Voting Menu</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://raw.githubusercontent.com/Louguerrier22/MayorSystem/main/docs/images/perk-catalog.png" width="100%" alt="MayorSystem Perk Catalog" />
+        <br />
+        <sub>Perk Catalog</sub>
+      </td>
+      <td width="50%" align="center">
+        <img src="https://raw.githubusercontent.com/Louguerrier22/MayorSystem/main/docs/images/mayor-npc.png" width="100%" alt="MayorSystem Mayor NPC" />
+        <br />
+        <sub>Mayor NPC</sub>
       </td>
     </tr>
   </table>
@@ -92,7 +104,7 @@
 ### Other Work
 
 - **L1 Development** — Client web platforms, PHP/Laravel backends, Shopify themes, and custom integrations.
-- **Minecraft Plugins & Mods** — [ContractScrolls](https://github.com/Louguerrier22/ContractScrolls), [SuperClearChat](https://github.com/Louguerrier22/SuperClearChat), [EscapeElytraMacer](https://github.com/Louguerrier22/EscapeElytraMacer), [MinecraftPCviber](https://github.com/Louguerrier22/MinecraftPCviber), and [DecentralizedChat](https://github.com/Louguerrier22/DecentralizedChat).
+- **Minecraft Plugins & Mods** — [SuperClearChat](https://github.com/Louguerrier22/SuperClearChat), [EscapeElytraMacer](https://github.com/Louguerrier22/EscapeElytraMacer), [MinecraftPCviber](https://github.com/Louguerrier22/MinecraftPCviber), and [DecentralizedChat](https://github.com/Louguerrier22/DecentralizedChat).
 - **StarForgedSMP** *(Legacy)* — Past Java/Bedrock crossplay network (Kotlin, Paper, Velocity, PostgreSQL).
 
 <p align="center">
