@@ -1,0 +1,13 @@
+<svg width="900" height="180" viewBox="0 0 900 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow3" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="180" rx="12" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect width="900" height="180" rx="12" fill="url(#glow3)"/>
+  <text x="450" y="76" text-anchor="middle" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="40" font-weight="700" letter-spacing="-1">L1cked</text>
+  <text x="450" y="112" text-anchor="middle" fill="#9EA7B3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15">Full-Stack &amp; Systems Developer · Founder, L1 Development</text>
+  <text x="450" y="142" text-anchor="middle" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Rust · PHP / Laravel · Kotlin · TypeScript · Tauri · PostgreSQL</text>
+</svg>

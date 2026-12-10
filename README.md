@@ -1,78 +1,53 @@
-<div align="center">
-
-# Hey, I'm L1cked
-
-**Building desktop apps, local AI tooling, web platforms, and Minecraft systems.**
-
-![Followers](https://img.shields.io/github/followers/Louguerrier22?label=Followers&style=flat-square&color=0ea5e9)
-[![Repositories](https://img.shields.io/badge/Projects-GitHub-111827?style=flat-square&logo=github)](https://github.com/Louguerrier22?tab=repositories)
-[![Discord](https://img.shields.io/badge/Discord-Connect-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/660765177527926795)
-
-</div>
-
----
-
-## About Me
-
-- Primarily building with **Kotlin, TypeScript, Rust, and Tauri**, alongside **Java, Astro, PowerShell, Python, and PHP/Laravel**.
-- Working across **desktop apps, Minecraft server systems, local AI / LLMs, web platforms, networking, and cybersecurity**.
-- Shipping websites, client platforms, integrations, and custom software through **L1 Development**.
-- Focused on clear interfaces, reliable behavior, and maintainable code.
-
-## Tech Stack
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,ts,rust,tauri,astro,js,java,gradle&theme=dark" alt="Kotlin, TypeScript, Rust, Tauri, Astro, JavaScript, Java, Gradle" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=powershell,python,php,laravel,postgres,mysql,git,bash&theme=dark" alt="PowerShell, Python, PHP, Laravel, PostgreSQL, MySQL, Git, Bash" />
+  <img src="assets/hero.svg" width="100%" alt="L1cked — Full-Stack & Systems Developer" />
 </p>
 
 <p align="center">
-  <strong>Local AI:</strong> GGUF &middot; llama.cpp &middot; LM Studio &middot; Ollama &middot; Hugging Face<br />
-  <strong>Minecraft:</strong> Paper &middot; Velocity &middot; Fabric &middot; Geyser/Floodgate
+  <a href="https://github.com/Louguerrier22?tab=repositories">Projects</a> ·
+  <a href="https://louguerrier22.github.io/MayorSystem/">MayorSystem</a> ·
+  <a href="https://discord.com/users/660765177527926795">Discord</a>
 </p>
 
 ---
 
-## Featured Projects
+### Featured
 
-### [Reponiq](https://github.com/Louguerrier22/Reponiq)
-A fast, lightweight, cross-platform Git & GitHub desktop client built with **TypeScript, Rust, and Tauri** to manage repositories, track activity, and streamline daily workflows.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/Louguerrier22/Reponiq">Reponiq</a></h4>
+      <p>Fast, lightweight Git &amp; GitHub desktop client.</p>
+      <sub>Rust · Tauri · TypeScript</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/Louguerrier22/MayorSystem">MayorSystem</a></h4>
+      <p>Elections &amp; perks engine for Paper 1.21.4+ servers.</p>
+      <sub>Kotlin · Astro · <a href="https://modrinth.com/plugin/mayorsystem">Modrinth</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/Louguerrier22/llm-usb">llm-usb</a></h4>
+      <p>Portable open-weight LLM library &amp; benchmarks for USB.</p>
+      <sub>PowerShell · Docs</sub>
+    </td>
+  </tr>
+</table>
 
-### [MayorSystem](https://github.com/Louguerrier22/MayorSystem)
-A customizable Paper 1.21.4+ plugin for mayor elections, voting, server-wide perks, displays, admin tools, and addon development.
-[Website](https://louguerrier22.github.io/MayorSystem/) · [Docs](https://github.com/Louguerrier22/MayorSystem/tree/main/docs) · [Modrinth](https://modrinth.com/plugin/mayorsystem)
-
-### [llm-usb](https://github.com/Louguerrier22/llm-usb)
-A curated, portable library of top open-weight and uncensored GGUF LLMs (from 8 GB laptops to 96 GB workstations) designed for an exFAT USB drive, with resumable download scripts and benchmarks.
-
----
-
-## More Projects
-
-| Project | Description |
-| --- | --- |
-| [**ContractScrolls**](https://github.com/Louguerrier22/ContractScrolls) | Evidence tools to lighten moderation workload for Minecraft server staff. |
-| [**SystemSellAddon**](https://github.com/Louguerrier22/SystemSellAddon) | Sell/worth plugin with MayorSystem perk bonus integration. |
-| [**SystemSkyblockStyleAddon**](https://github.com/Louguerrier22/SystemSkyblockStyleAddon) | Skyblock-style perks addon for MayorSystem. |
-| [**SuperClearChat**](https://github.com/Louguerrier22/SuperClearChat) | Lightweight clear-chat plugin for Minecraft 1.21+. |
-| [**MinecraftPCviber**](https://github.com/Louguerrier22/MinecraftPCviber) | Gameplay-driven RGB lighting through OpenRGB. |
-| [**DecentralizedChat**](https://github.com/Louguerrier22/DecentralizedChat) | Decentralized chat experiment written in Kotlin. |
-| **StarForgedSMP** *(Legacy)* | Past crossplay Minecraft network (Kotlin, Paper, Velocity, PostgreSQL, Geyser/Floodgate). |
-
----
-
-## GitHub Stats
+### Stack
 
 <p align="center">
-  <a href="https://github.com/Louguerrier22">
-    <img src="https://streak-stats.demolab.com?user=Louguerrier22&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub contribution streak" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=rust,tauri,php,laravel,kotlin,ts,js,astro&theme=dark" alt="Primary stack" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,go,python,postgres,mysql,gradle,git,bash&theme=dark" alt="Secondary stack" />
 </p>
 
----
+### Other Work
+
+- **L1 Development** — Client web platforms, PHP/Laravel backends, Shopify themes, and custom integrations.
+- **Minecraft Ecosystem** — [ContractScrolls](https://github.com/Louguerrier22/ContractScrolls), [SystemSellAddon](https://github.com/Louguerrier22/SystemSellAddon), [SystemSkyblockStyleAddon](https://github.com/Louguerrier22/SystemSkyblockStyleAddon), [SuperClearChat](https://github.com/Louguerrier22/SuperClearChat), [MinecraftPCviber](https://github.com/Louguerrier22/MinecraftPCviber), and [DecentralizedChat](https://github.com/Louguerrier22/DecentralizedChat).
+- **StarForgedSMP** *(Legacy)* — Past Java/Bedrock crossplay network (Kotlin, Paper, Velocity, PostgreSQL).
 
 <p align="center">
-  Questions about a project or want to talk dev? Open an issue or <a href="https://discord.com/users/660765177527926795"><strong>reach out on Discord</strong></a>.
+  <img src="https://github-readme-stats.vercel.app/api?username=Louguerrier22&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
 </p>
+
